@@ -31,6 +31,7 @@ A curated list of tools, MCP servers, protocols, and resources for AI-powered ad
 ### Google Ads
 
 - **[Google Ads MCP (Official)](https://github.com/nicholasgoulet/google-ads-mcp-server)** - Google's official open-source MCP server for Google Ads API. Read-only: diagnostics and analytics via GAQL queries.
+- **[Pipeyield](https://pipeyield.com/claude)** - AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding. Hosted MCP server; needs a Pipeyield sign-in.
 - Community alternatives with read-write support exist on GitHub.
 
 ### Meta (Facebook/Instagram) Ads
